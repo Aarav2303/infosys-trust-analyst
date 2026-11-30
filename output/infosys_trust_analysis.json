@@ -1,0 +1,175 @@
+{
+  "company": "Infosys",
+  "analysis_period": "Q3 FY25 to Q2 FY27",
+  "overall_trust_assessment": {
+    "overall_confidence_score": 6.5,
+    "confidence_label": "Moderate",
+    "executive_summary": "Infosys has a mixed but generally credible record: FY26 revenue guidance was raised during the year and actual growth landed within the latest range, while FY26 margin, cash generation, fresher hiring and the announced buyback were substantially delivered (Q4FY26-1.pdf, Q4FY26-3.pdf). The weaker signal is repeated downward revision of FY27 growth guidance, following FY25 growth below the Q3FY25 guidance range (Q2FY27-1.pdf, Q4FY25-1.pdf). AI activity is supported by measurable reported outputs, but the original agent-deployment commitment is not directly traceable to a like-for-like delivery measure (Q3FY26-3.pdf, Q2FY27-1.pdf). The supplied record contains no explicit CEO succession commitment, so succession planning and related board oversight cannot be assessed from this evidence set.",
+    "where_management_delivered": [
+      "FY26 revenue finished at 3.1% constant-currency growth, within the latest FY26 guidance of 3.0%-3.5% (Q3FY26-1.pdf, Q4FY26-1.pdf).",
+      "FY26 reported operating margin of 20.3% and adjusted margin of 21.0% were within the 20%-22% guidance range (Q4FY26-1.pdf).",
+      "FY26 free cash flow conversion was 112.6% of net profit, exceeding the above-100% expectation (Q4FY26-1.pdf).",
+      "The FY26 fresher plan of more than 20,000 hires was reported as achieved (Q4FY26-3.pdf).",
+      "The ₹18,000 crore buyback was subsequently described as completed, and FY26 shareholder returns included the buyback (Q3FY26-1.pdf, Q4FY26-1.pdf)."
+    ],
+    "where_management_delayed_or_revised": [
+      "FY25 constant-currency growth was 4.2%, below the Q3FY25 guidance range of 4.5%-5.0% (Q3FY25-1.pdf, Q4FY25-1.pdf).",
+      "FY27 constant-currency growth guidance was reduced from 1.5%-3.5% to 1.5%-3.0%, then to 1%-2%; full-year delivery remains unreported in this period (Q4FY26-1.pdf, Q1FY27-1.pdf, Q2FY27-1.pdf).",
+      "The AI-agent commitment lacks a directly comparable disclosed measure of how many of the specific agents announced in Q3FY25 were deployed for clients (Q3FY25-3.pdf, Q3FY26-3.pdf).",
+      "CEO succession planning cannot be evaluated: no explicit succession commitment or timetable appears in the supplied quarter-by-quarter evidence."
+    ],
+    "forward_looking_guidance_for_investors": [
+      "Give revenue guidance less weight when the macro outlook is uncertain; track each revision and distinguish the current range from the original range (Q4FY26-1.pdf, Q1FY27-1.pdf, Q2FY27-1.pdf).",
+      "For margin, assess results against both the stated range and the reported-versus-adjusted basis; the two measures differ materially in FY26 (Q4FY26-1.pdf).",
+      "Treat cash-flow, fresher-hiring and capital-return statements as more verifiable when they include measurable thresholds or amounts, and confirm later completion in filings (Q4FY25-3.pdf, Q4FY26-1.pdf, Q4FY26-3.pdf).",
+      "Treat AI project, agent and adoption counts as execution indicators, not automatically as evidence of commercial revenue or completion of an earlier deployment target (Q3FY25-3.pdf, Q3FY26-3.pdf, Q2FY27-1.pdf).",
+      "Do not infer CEO succession readiness from operating or capital-allocation disclosures; require an explicit succession and board-oversight disclosure before assigning confidence on that topic."
+    ]
+  },
+  "commitments_tracker": [
+    {
+      "id": "COMM-01",
+      "category": "Revenue Guidance",
+      "commitment_made": "FY25 revenue growth guidance was revised to 4.5%-5.0% in constant currency.",
+      "quarter_announced": "Q3FY25",
+      "source_document": "Q3FY25-1.pdf, Q3FY25-3.pdf",
+      "what_actually_happened": "FY25 constant-currency revenue growth was 4.2%, below the stated guidance range.",
+      "verdict": "Failed",
+      "evidence_quote": "FY25 revenue: $19,277 million; constant-currency growth 4.2%, reported growth 3.9%.",
+      "evidence_source": "Q4FY25-1.pdf",
+      "analyst_note": "The final result missed the 4.5%-5.0% range by 0.3 percentage points at the lower bound. The supplied evidence does not establish that this miss was caused solely by execution or solely by macro conditions (Q3FY25-3.pdf, Q4FY25-1.pdf)."
+    },
+    {
+      "id": "COMM-02",
+      "category": "Revenue Guidance",
+      "commitment_made": "FY26 constant-currency growth guidance began at 0%-3%, then was revised to 1%-3%, 2%-3%, and finally 3.0%-3.5%.",
+      "quarter_announced": "Q4FY25",
+      "source_document": "Q4FY25-1.pdf, Q1FY26-1.pdf, Q2FY26-1.pdf, Q3FY26-1.pdf",
+      "what_actually_happened": "FY26 constant-currency growth was 3.1%, within the latest 3.0%-3.5% range and slightly above the earlier ranges.",
+      "verdict": "Delivered / Raised",
+      "evidence_quote": "FY26 revenue was $20,158 million, up 3.1% in constant currency and 4.6% in reported currency.",
+      "evidence_source": "Q4FY26-1.pdf",
+      "analyst_note": "The guidance trajectory improved through FY26, and the final result met the latest range. The outcome should be evaluated against the latest revision, while retaining the initial range as evidence of how expectations changed (Q4FY25-1.pdf, Q1FY26-1.pdf, Q2FY26-1.pdf, Q3FY26-1.pdf, Q4FY26-1.pdf)."
+    },
+    {
+      "id": "COMM-03",
+      "category": "Revenue Guidance",
+      "commitment_made": "FY27 constant-currency growth guidance was initially 1.5%-3.5%, then revised to 1.5%-3.0% and subsequently to 1%-2%.",
+      "quarter_announced": "Q4FY26",
+      "source_document": "Q4FY26-1.pdf, Q1FY27-1.pdf, Q2FY27-1.pdf",
+      "what_actually_happened": "By Q2FY27, guidance had been reduced to 1%-2%. H1 revenue growth was 1.9% in constant currency, but a full-year result is not available in the period provided.",
+      "verdict": "Revised Downward",
+      "evidence_quote": "FY27 revenue growth guidance: 1%-2% year on year in constant currency. H1 revenue was $10,227 million, up 1.9% year on year in constant currency.",
+      "evidence_source": "Q2FY27-1.pdf, Q2FY27-3.pdf",
+      "analyst_note": "The two successive reductions are a meaningful reliability caution even though H1 growth remained within the latest range. Full-year delivery is not yet testable from the supplied quarters (Q4FY26-1.pdf, Q1FY27-1.pdf, Q2FY27-1.pdf, Q2FY27-3.pdf)."
+    },
+    {
+      "id": "COMM-04",
+      "category": "Operating Margin",
+      "commitment_made": "FY26 operating margin guidance was 20%-22%; management also stated an aspiration to improve margin from FY25 levels.",
+      "quarter_announced": "Q4FY25",
+      "source_document": "Q4FY25-1.pdf, Q4FY25-3.pdf",
+      "what_actually_happened": "FY26 reported IFRS operating margin was 20.3%, and adjusted operating margin was 21.0%, both within the guidance range.",
+      "verdict": "Delivered",
+      "evidence_quote": "FY26 reported IFRS operating margin was 20.3%; adjusted operating margin was 21.0%.",
+      "evidence_source": "Q4FY26-1.pdf, Q4FY26-2.pdf",
+      "analyst_note": "The numeric range was met. The separate aspiration to improve margin is less clear-cut because reported and adjusted bases differ and the supplied FY25 comparator is not presented on a fully like-for-like adjusted basis (Q4FY25-3.pdf, Q4FY26-1.pdf, Q4FY26-2.pdf)."
+    },
+    {
+      "id": "COMM-05",
+      "category": "Operating Margin",
+      "commitment_made": "FY27 operating margin guidance was set at 20%-22% and retained at that level through Q2FY27.",
+      "quarter_announced": "Q4FY26",
+      "source_document": "Q4FY26-1.pdf, Q1FY27-1.pdf, Q2FY27-1.pdf",
+      "what_actually_happened": "H1FY27 operating margin was 21.0%, within the guidance range; FY27 is not complete in the supplied record.",
+      "verdict": "In Progress",
+      "evidence_quote": "H1 operating margin was 21.0%.",
+      "evidence_source": "Q2FY27-1.pdf, Q2FY27-2.pdf",
+      "analyst_note": "The H1 result is within range, but management identified H2 headwinds including compensation hikes, softer seasonal revenue and AI productivity sharing. Full-year delivery remains unverified (Q2FY27-1.pdf, Q2FY27-3.pdf)."
+    },
+    {
+      "id": "COMM-06",
+      "category": "Capital Allocation",
+      "commitment_made": "Management expected FY26 free cash flow to exceed 100% of net profit.",
+      "quarter_announced": "Q4FY25",
+      "source_document": "Q4FY25-3.pdf",
+      "what_actually_happened": "FY26 free cash flow conversion was 112.6% of net profit; adjusted conversion was also above 100%.",
+      "verdict": "Delivered",
+      "evidence_quote": "FY26 free cash flow was $3,733 million, with FCF conversion of 112.6% of net profit.",
+      "evidence_source": "Q4FY26-1.pdf",
+      "analyst_note": "The reported result exceeded the threshold. The adjusted FY26 conversion was 106%, also above 100%, although the two measures use different adjustments (Q4FY25-3.pdf, Q4FY26-1.pdf, Q4FY26-3.pdf)."
+    },
+    {
+      "id": "COMM-07",
+      "category": "Capital Allocation",
+      "commitment_made": "Infosys announced a ₹18,000 crore tender-route buyback at ₹1,800 per share, expected to be completed in Q3FY26 subject to shareholder approval.",
+      "quarter_announced": "Q2FY26",
+      "source_document": "Q2FY26-1.pdf, Q2FY26-3.pdf",
+      "what_actually_happened": "The buyback was subsequently described as completed, and FY26 shareholder returns included the recently concluded buyback.",
+      "verdict": "Delivered",
+      "evidence_quote": "over ₹37,500 crore to shareholders in FY26 through the interim dividend, proposed final dividend and recently concluded buyback.",
+      "evidence_source": "Q4FY26-1.pdf",
+      "analyst_note": "The expected timing was Q3FY26 and the later FY26 disclosure includes the completed buyback in shareholder returns. The quoted aggregate return is not a standalone buyback amount (Q2FY26-1.pdf, Q3FY26-1.pdf, Q4FY26-1.pdf)."
+    },
+    {
+      "id": "COMM-08",
+      "category": "Capital Allocation",
+      "commitment_made": "The Board approved a ₹23 per-share FY26 interim dividend, 9.5% above the FY25 interim dividend; FY26 total dividend was later indicated at ₹48 per share.",
+      "quarter_announced": "Q2FY26",
+      "source_document": "Q2FY26-1.pdf, Q2FY26-3.pdf, Q4FY26-2.pdf, Q4FY26-3.pdf",
+      "what_actually_happened": "The FY26 total dividend was stated as ₹48 per share, up 11.6% year over year. The next interim dividend announced in Q2FY27 was ₹26 per share, 13% higher than the prior year.",
+      "verdict": "Delivered / Raised",
+      "evidence_quote": "total FY26 dividend to ₹48 per share, up 11.6% over last year; interim dividend of ₹26 per share, 13% higher than last year.",
+      "evidence_source": "Q4FY26-2.pdf, Q4FY26-3.pdf, Q2FY27-1.pdf",
+      "analyst_note": "The reported annual dividend level and the subsequent higher interim dividend support a rising-payout record. The FY26 final dividend was proposed subject to shareholder approval, so the cited total should be read in that context (Q2FY26-1.pdf, Q4FY26-3.pdf, Q2FY27-1.pdf)."
+    },
+    {
+      "id": "COMM-09",
+      "category": "Hiring & Operations",
+      "commitment_made": "Management expected to hire more than 20,000 freshers in FY26.",
+      "quarter_announced": "Q4FY25",
+      "source_document": "Q4FY25-3.pdf",
+      "what_actually_happened": "More than 20,000 freshers were reported as onboarded in FY26.",
+      "verdict": "Delivered",
+      "evidence_quote": "onboarding more than 20,000 freshers in FY26.",
+      "evidence_source": "Q4FY26-3.pdf",
+      "analyst_note": "The reported hiring outcome met the stated FY26 plan. Hiring should be considered alongside the reported headcount and utilization levels, rather than as a standalone measure of demand (Q4FY25-3.pdf, Q4FY26-2.pdf, Q4FY26-3.pdf)."
+    },
+    {
+      "id": "COMM-10",
+      "category": "Hiring & Operations",
+      "commitment_made": "Management planned to recruit approximately 20,000 college graduates in FY27.",
+      "quarter_announced": "Q1FY27",
+      "source_document": "Q1FY27-3.pdf",
+      "what_actually_happened": "Management reported approximately 13,000 fresher hires in H1FY27, including about 8,000 in Q2. The full-year hiring outcome is not yet available.",
+      "verdict": "In Progress",
+      "evidence_quote": "about 13,000 in H1 and 8,000 in Q2.",
+      "evidence_source": "Q2FY27-3.pdf",
+      "analyst_note": "The H1 count indicates substantial progress against the approximately 20,000 plan, but does not establish completion. The hiring commitment remains open until the FY27 outcome is reported (Q1FY27-3.pdf, Q2FY27-3.pdf)."
+    },
+    {
+      "id": "COMM-11",
+      "category": "AI & Strategic Execution",
+      "commitment_made": "Management said it was developing over 100 new Generative AI agents for deployment within clients.",
+      "quarter_announced": "Q3FY25",
+      "source_document": "Q3FY25-3.pdf",
+      "what_actually_happened": "Later disclosures reported more than 500 agents built and 4,600 AI projects; by Q2FY27, AI revenue was 10.5% of total revenue. These figures indicate progress but do not directly confirm deployment of the specific 100-plus agents announced in Q3FY25.",
+      "verdict": "In Progress",
+      "evidence_quote": "4,600 AI projects, over 28 million lines of code generated using AI, and over 500 agents built. Q2 AI revenue was 10.5% of total revenue and grew 29% sequentially.",
+      "evidence_source": "Q3FY26-3.pdf, Q2FY27-1.pdf",
+      "analyst_note": "The later scale indicators and AI revenue contribution support continued execution, but the reporting does not provide a like-for-like count of the original agents deployed for clients. That prevents a clean delivered/not-delivered verdict on the original commitment (Q3FY25-3.pdf, Q3FY26-3.pdf, Q2FY27-1.pdf)."
+    },
+    {
+      "id": "COMM-12",
+      "category": "Leadership & Governance",
+      "commitment_made": "The supplied record contains no explicit CEO succession commitment or timetable. The assessable board-level governance evidence is limited to formal Board actions on dividends, including proposals subject to shareholder approval.",
+      "quarter_announced": "Q4FY25",
+      "source_document": "Q4FY25-1.pdf, Q4FY26-2.pdf, Q4FY26-3.pdf",
+      "what_actually_happened": "The Board later proposed a ₹25 per-share FY26 final dividend, which would bring the stated FY26 total dividend to ₹48 per share. The supplied evidence still does not provide a CEO succession plan or timetable.",
+      "verdict": "In Progress",
+      "evidence_quote": "The Board proposed a final dividend of ₹25 per share; total FY26 dividend to ₹48 per share, up 11.6% over last year.",
+      "evidence_source": "Q4FY26-2.pdf, Q4FY26-3.pdf",
+      "analyst_note": "This demonstrates a documented Board approval process for capital returns, not succession readiness. The succession question is unassessable from the supplied evidence; absence from this dataset is not proof that the company made no disclosure elsewhere (Q4FY25-1.pdf, Q4FY26-3.pdf)."
+    }
+  ]
+}
