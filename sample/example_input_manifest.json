@@ -1,0 +1,13 @@
+{
+  "company": "Example Company",
+  "transcripts": [
+    {
+      "quarter": "Q1FY27",
+      "path": "C:\\replace-with-your-transcript\\Q1FY27-earnings-call.pdf",
+      "management_speakers": [
+        "Example Chief Executive",
+        "Example Chief Financial Officer"
+      ]
+    }
+  ]
+}

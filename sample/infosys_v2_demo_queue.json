@@ -1,0 +1,78 @@
+{
+  "demo_only": true,
+  "warning": "These are curated Infosys v2 review examples. New transcripts use generic rule-based candidates and must not inherit these claims.",
+  "queue": [
+    {
+      "id": "demo-deal-fy28",
+      "kind": "projection",
+      "topic": "FY28 mega-deal growth contribution",
+      "materiality": "high",
+      "target_period": "FY28",
+      "conditions": "A management projection; contract value is not recognized FY28 revenue.",
+      "evidence_class": "management_statement",
+      "independent_corroboration": false,
+      "disposition": {
+        "action": "tracked",
+        "reason": "Curated demo claim DEAL-FY28 tracks transition and later contribution separately.",
+        "target": "DEAL-FY28",
+        "reviewer": "curated-demo"
+      },
+      "evidence": {
+        "id": "Q2FY27:4:1",
+        "quarter": "Q2FY27",
+        "filename": "Q2FY27-3.pdf",
+        "page": 4,
+        "speaker": "Jayesh Sanghrajka",
+        "quote": "This deal is expected to contribute over 1% growth for the company in FY28."
+      }
+    },
+    {
+      "id": "demo-ai-pricing",
+      "kind": "risk",
+      "topic": "AI revenue and pricing pressure",
+      "materiality": "high",
+      "target_period": "Q2FY27",
+      "conditions": "Revenue share and price pressure should be assessed together; net economic impact remains unresolved.",
+      "evidence_class": "management_statement",
+      "independent_corroboration": false,
+      "disposition": {
+        "action": "investigated",
+        "reason": "Curated demo investigation links growth, pricing, margin disclosure, and renewal timing without inferring net impact.",
+        "target": "AI growth versus pricing pressure",
+        "reviewer": "curated-demo"
+      },
+      "evidence": {
+        "id": "Q2FY27:13:8",
+        "quarter": "Q2FY27",
+        "filename": "Q2FY27-3.pdf",
+        "page": 13,
+        "speaker": "Salil Parekh",
+        "quote": "the pricing pressure coming through across in different clients across the industries"
+      }
+    },
+    {
+      "id": "demo-ceo-event",
+      "kind": "reported_actual",
+      "topic": "CEO appointment event",
+      "materiality": "high",
+      "target_period": "Q1FY27",
+      "conditions": "An appointment announcement is not an originating succession commitment.",
+      "evidence_class": "management_statement",
+      "independent_corroboration": false,
+      "disposition": {
+        "action": "excluded",
+        "reason": "No dated succession commitment was identified in the curated transcript record.",
+        "target": null,
+        "reviewer": "curated-demo"
+      },
+      "evidence": {
+        "id": "Q1FY27:3:3",
+        "quarter": "Q1FY27",
+        "filename": "Q1FY27-3.pdf",
+        "page": 3,
+        "speaker": "Nandan Nilekani",
+        "quote": "the Board has decided today to appoint a new CEO who is coming from inside Infosys, from within, an internal candidate. His name is Ashiss Dash."
+      }
+    }
+  ]
+}

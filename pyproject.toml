@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trust-analyst"
+version = "2.0.0rc1"
+description = "Offline-first transcript evidence review with human disposition gates"
+requires-python = ">=3.10"
+dependencies = [
+  "pymupdf>=1.24.0",
+  "streamlit>=1.40.0"
+]
+
+[project.optional-dependencies]
+openai = ["openai>=1.50.0"]
+gemini = ["google-genai>=1.0.0"]
+providers = ["openai>=1.50.0", "google-genai>=1.0.0"]
+
+[project.scripts]
+trust-analyst = "trust_analyst.cli:main"
+
+[tool.setuptools]
+packages = ["trust_analyst"]
