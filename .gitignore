@@ -1,5 +1,13 @@
-.env 
-.venv/ 
-__pycache__/ 
-*.pyc 
+.env
+.env.*
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.streamlit/secrets.toml
+workspace/
+working_run/
+private_output/
+*.key
+*.pem
 output/parsed_corpus.json

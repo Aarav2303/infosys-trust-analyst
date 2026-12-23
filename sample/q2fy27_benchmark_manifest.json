@@ -1,0 +1,14 @@
+{
+  "company": "Infosys Limited",
+  "transcripts": [
+    {
+      "quarter": "Q2FY27",
+      "path": "data/Q2FY27-3.pdf",
+      "management_speakers": [
+        "Sandeep Mahindroo",
+        "Salil Parekh",
+        "Jayesh Sanghrajka"
+      ]
+    }
+  ]
+}
